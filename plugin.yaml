@@ -1,0 +1,5 @@
+name: openkodo
+kind: model-provider
+version: 0.1.0
+description: OpenKodo provider profile for Hermes Agent (built-in api.openkodo.ai endpoint)
+author: Hermes Agent local plugin

@@ -1,0 +1,77 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "object": "model",
+      "owned_by": "openkodo",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "context_length": 1000000,
+      "max_output_tokens": 393216,
+      "max_completion_tokens": 393216,
+      "architecture": {
+        "input_modalities": ["text", "image"],
+        "modality": "text+image->text",
+        "output_modalities": ["text"]
+      },
+      "supported_parameters": [
+        "stream", "max_tokens", "temperature", "top_p", "tools",
+        "tool_choice", "response_format", "reasoning", "reasoning_effort"
+      ],
+      "reasoning": {
+        "supported": true,
+        "efforts": ["none", "low", "high", "max"]
+      },
+      "reasoning_efforts": ["none", "low", "high", "max"]
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "object": "model",
+      "owned_by": "openkodo",
+      "name": "Claude Sonnet 5.6",
+      "context_length": 1000000,
+      "max_output_tokens": 64000,
+      "max_completion_tokens": 64000,
+      "architecture": {
+        "input_modalities": ["text", "image"],
+        "modality": "text+image->text",
+        "output_modalities": ["text"]
+      },
+      "supported_parameters": [
+        "stream", "max_tokens", "temperature", "top_p", "tools",
+        "tool_choice", "response_format", "reasoning", "reasoning_effort"
+      ],
+      "reasoning": {
+        "supported": true,
+        "efforts": ["low", "medium", "high"]
+      },
+      "reasoning_efforts": ["low", "medium", "high"]
+    },
+    {
+      "id": "kling-3.0",
+      "object": "model",
+      "owned_by": "openkodo",
+      "name": "Kling 3.0",
+      "context_length": 1000000,
+      "architecture": {
+        "input_modalities": ["text"],
+        "modality": "text->text",
+        "output_modalities": ["text"]
+      },
+      "supported_parameters": ["stream", "max_tokens", "temperature", "top_p"]
+    },
+    {
+      "id": "qwen-image-3.0",
+      "object": "model",
+      "owned_by": "openkodo",
+      "name": "Qwen Image 3.0",
+      "context_length": 1000000,
+      "architecture": {
+        "input_modalities": ["text"],
+        "modality": "text->image",
+        "output_modalities": ["image"]
+      },
+      "supported_parameters": ["stream", "max_tokens", "temperature", "top_p"]
+    }
+  ]
+}
